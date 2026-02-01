@@ -1,0 +1,62 @@
+[
+  {
+    "start_time": 0.0,
+    "end_time": 48.5,
+    "title": "City Approves Historic $500M Climate Plan",
+    "summary": "Breaking news coverage of the city council's landmark 8-1 vote approving a major climate initiative that will transform public infrastructure with solar panels and electric buses.",
+    "key_points": [
+      "Council votes 8-1 for $500M climate initiative",
+      "Solar panels on all public buildings in 3 years",
+      "500 electric buses to replace diesel fleet"
+    ],
+    "category": "breaking"
+  },
+  {
+    "start_time": 55.0,
+    "end_time": 105.0,
+    "title": "Mayor's Emotional Call to Action",
+    "summary": "Mayor Thompson delivers a powerful statement about leadership and creating a better future for the next generation, calling the initiative a message to the world.",
+    "key_points": [
+      "\"This is about showing the world what's possible\"",
+      "\"Our children deserve clean air\"",
+      "40% emission reduction projected over decade"
+    ],
+    "category": "interview"
+  },
+  {
+    "start_time": 120.0,
+    "end_time": 178.0,
+    "title": "The Numbers Behind the Green Revolution",
+    "summary": "Economic analysis reveals the initiative will create 15,000 jobs and generate hundreds of millions in healthcare savings from reduced pollution.",
+    "key_points": [
+      "15,000 new clean energy jobs projected",
+      "Economic returns expected within 5 years",
+      "Healthcare savings in hundreds of millions"
+    ],
+    "category": "data"
+  },
+  {
+    "start_time": 125.0,
+    "end_time": 175.0,
+    "title": "40-Year Resident's Emotional Reaction",
+    "summary": "A long-time resident shares a touching reaction to the climate vote, reflecting on what it means for her grandchildren's future in the city.",
+    "key_points": [
+      "Resident of 40 years reflects on change",
+      "\"My grandkids will grow up in a cleaner city\"",
+      "Community gathers to celebrate decision"
+    ],
+    "category": "human_interest"
+  },
+  {
+    "start_time": 228.0,
+    "end_time": 282.0,
+    "title": "Poll: 72% Support Climate Tax Increase",
+    "summary": "New polling data shows unprecedented public support for climate action, with a 15-point surge in willingness to pay higher taxes for green initiatives.",
+    "key_points": [
+      "72% would support higher taxes for green initiatives",
+      "15 percentage point increase in just 2 years",
+      "Public support at all-time high"
+    ],
+    "category": "data"
+  }
+]

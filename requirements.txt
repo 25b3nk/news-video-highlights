@@ -1,0 +1,12 @@
+# Core dependencies
+moviepy>=1.0.3
+
+# MoviePy dependencies (often need explicit install)
+imageio>=2.9.0
+imageio-ffmpeg>=0.4.7
+numpy>=1.21.0
+Pillow>=8.0.0
+
+# For text rendering in moviepy
+decorator>=4.4.2
+proglog>=0.1.10
